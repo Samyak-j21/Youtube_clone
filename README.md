@@ -1,4 +1,5 @@
-My Front-end Learning Journey: # A YouTube Clone 🚀
+# A YouTube Clone 🚀
+My Front-end Learning Journey:
 Hey everyone! Welcome to my little corner on GitHub. This repository documents a fun project I built as part of my personal journey to learn web development. This is a front-end-only project where I recreated the look and feel of the YouTube homepage using just HTML, CSS, and JavaScript. It was a great way to put everything I've learned into a single, cohesive project.
 
 ✨ About This Project
