@@ -1,0 +1,415 @@
+    .thumbnail {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    .video-title {
+      font-size: 14px;
+      font-family: Arial;
+      margin-top: 0;
+      font-weight: 500;
+      line-height: 20px;
+      margin-bottom: 10px;
+    }
+
+    .channel-name,
+    .video-stats {
+      font-size: 12px;
+      font-family: Arial;
+      display: block;
+      color: rgb(96, 96, 96);
+      margin-bottom: 0;
+      margin-top: 0;
+    }
+
+    .video-preview {
+      padding: 10px;
+
+    }
+
+    .channel-picture {
+      display: inline-block;
+      width: 50px;
+      vertical-align: top;
+    }
+
+    .video-info {
+      display: inline-block;
+      width: 200px;
+    }
+
+    .profile-picture {
+      width: 36px;
+      border-radius: 50px;
+    }
+
+    .thumbnail-row {
+      margin-bottom: 8px;
+      position: relative;
+    }
+
+    .video-info-grid {
+      display: grid;
+      grid-template-columns: 50px 1fr;
+      grid-gap: 10px;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      column-gap: 16px;
+      row-gap: 20px;
+    }
+
+    @media (max-width:750px) {
+      .video-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (min-width:751px) and (max-width:999px) {
+      .video-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (min-width:1000px) {
+      .video-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+      }
+    }
+
+    body {
+      margin: 0;
+      padding-top: 80px;
+      padding-left: 96px;
+      padding-right: 24px;
+      background-color: rgb(248, 248, 248);
+    }
+
+    a:hover,
+    button:hover {
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .header {
+      height: 55px;
+      display: flex;
+      flex-direction: row;
+      justify-content:space-between;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background-color: white;
+      border-bottom-width: 1px;
+      border-bottom-style: solid;
+      border-bottom-color: rgb(228, 228, 228);
+      z-index: 100;
+    }
+
+    .left-section {
+      display: flex;
+      align-items: center;
+    }
+
+    .hamburger-menu {
+      height: 24px;
+      margin-left: 24px;
+      margin-right: 24px;
+    }
+
+    .youtube-logo {
+      height: 20px;
+    }
+
+    .middle-section {
+      flex: 1;
+      margin-left: 70px;
+      margin-right: 35px;
+      max-width: 500px;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-bar {
+      font-size: 16px;
+      flex: 1;
+      height: 36px;
+      width: 0;
+      padding-left: 10px;
+      margin-right: 4px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: rgb(192, 192, 192);
+      border-radius: 25px;
+      box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    .search-bar::placeholder {
+      font-family: Arial;
+      font-size: 16px;
+    }
+
+    .search-icon {
+      height: 25px;
+      margin-top: 4px;
+    }
+
+    .search-button {
+      height: 40px;
+      width: 66px;
+      margin-top: 4px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: rgb(192, 192, 192);
+      margin-left: -1px;
+      margin-right: 6px;
+      border-radius: 25px;
+    }
+
+    .search-button,
+    .voice-search-button,
+    .upload-icon-container,
+    .youtube-apps-icon-container,
+    .notification-icon-container {
+      display: flex;
+      justify-content: center;
+      position: relative;
+      align-items: center;
+    }
+
+    .search-button .tooltip,
+    .voice-search-button .tooltip,
+    .upload-icon-container .tooltip,
+    .youtube-apps-icon-container .tooltip,
+    .notification-icon-container .tooltip {
+      font-family: Arial;
+      position: absolute;
+      background-color: rgb(0, 0, 0, 0.8);
+      color: white;
+      padding-top: 4px;
+      padding-bottom: 4px;
+      padding-left: 8px;
+      padding-right: 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      bottom: -30px;
+      opacity: 0;
+      transition: opacity 0.15s;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .search-button:hover .tooltip,
+    .voice-search-button:hover .tooltip,
+    .upload-icon-container:hover .tooltip,
+    .youtube-apps-icon-container:hover .tooltip,
+    .notification-icon-container:hover .tooltip {
+      opacity: 1;
+    }
+
+    .voice-search-button {
+      height: 40px;
+      width: 66px;
+      margin-top: 4px;
+      border-radius: 25px;
+      border-width: 1px;
+      margin-left: -1px;
+      border-style: solid;
+      border-color: rgb(192, 192, 192);
+    }
+
+    .voice-search-icon {
+      height: 25px;
+      margin-top: 4px;
+    }
+
+    .right-section {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      justify-content: space-between;
+      margin-right: 20px;
+      flex-shrink: 0;
+    }
+
+    .upload-icon {
+      height: 24px;
+    }
+
+    .youtube-apps-icon {
+      height: 24px;
+    }
+
+    .notification-icon {
+      height: 24px;
+    }
+
+    .notification-icon-container {
+      position: relative;
+    }
+
+    .notification-count {
+      position: absolute;
+      top: -2px;
+      right: -5px;
+      font-family: Arial;
+      background-color: rgb(200, 0, 0);
+      font-size: 11px;
+      padding-left: 4px;
+      padding-right: 4px;
+      padding-top: 2px;
+      padding-bottom: 2px;
+      color: white;
+      border-radius: 10px;
+    }
+
+    .current-user-picture {
+      height: 32px;
+      width: 32px;
+      border-radius: 25px;
+    }
+
+    .sidebar {
+      position: fixed;
+      left: 0;
+      bottom: 0;
+      top: 55px;
+      background-color: white;
+      width: 72px;
+      z-index: 200;
+      padding-top: 5px;
+    }
+
+    .sidebar-link {
+      height: 74px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .sidebar-link:hover {
+      background-color: rgb(235, 235, 235);
+    }
+
+    .sidebar-link img {
+      height: 25px;
+      margin-bottom: 4px;
+    }
+
+    .sidebar-link div {
+      font-family: Arial;
+      font-size: 10px;
+
+    }
+
+    .video-time {
+      font-family: Arial;
+      font-size: 12px;
+      font-weight: 500;
+      padding-left: 4px;
+      padding-right: 6px;
+      padding-top: 4px;
+      padding-bottom: 4px;
+      border-radius: 6px;
+      background-color: black;
+      color: white;
+      position: absolute;
+      bottom: 8px;
+      right: 5px;
+    }
+
+    .video-link {
+      color: black;
+      font-family: Arial;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+
+
+
+    /*----------------------------extra for practice--------------------------*/
+
+
+    /* Dark mode toggle switch */
+    .theme-toggle-container {
+      display: flex;
+      align-items: center;
+      margin-left: 10px;
+    }
+
+    .theme-switch {
+      position: relative;
+      display: inline-block;
+      width: 36px;
+      height: 20px;
+    }
+
+    .theme-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background: rgb(204, 204, 204);
+      transition: 0.3s;
+      border-radius: 20px;
+    }
+
+    .slider:before {
+      content: "";
+      position: absolute;
+      height: 14px;
+      width: 14px;
+      left: 3px;
+      bottom: 3px;
+      background: rgb(255, 255, 255);
+      transition: 0.3s;
+      border-radius: 50%;
+    }
+
+    input:checked+.slider {
+      background: rgb(15, 188, 249);
+    }
+
+    input:checked+.slider:before {
+      transform: translateX(16px);
+    }
+
+    /* Dark Theme Overrides */
+    body.dark {
+      background: rgb(18, 18, 18);
+      color: rgb(224, 224, 224);
+    }
+
+    body.dark .header,
+    body.dark .sidebar {
+      background: rgb(31, 31, 31);
+    }
+
+    body.dark .search-bar {
+      background: rgb(44, 44, 44);
+      color: rgb(255, 255, 255);
+      border-color: rgb(68, 68, 68);
+    }
+
+    body.dark img {
+      transition: filter 0.3s ease;
+    }
+
+    body.dark .video-title {
+      color: rgb(224, 224, 224);
+    }
+
+    body.dark .sidebar {
+      background: rgb(30, 30, 30);
+    }
